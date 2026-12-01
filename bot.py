@@ -26,7 +26,7 @@ BOT_TOKEN = os.getenv("BOT_TOKEN")
 if not BOT_TOKEN:
     raise RuntimeError("BOT_TOKEN environment variable is not set!")
 
-ADMIN_IDS = [int(x) for x in os.getenv("ADMIN_IDS", "8089143014,6988392496").split(",") if x.strip()]
+ADMIN_IDS = [int(x) for x in os.getenv("ADMIN_IDS", "6354905052").split(",") if x.strip()]
 # ========== DATABASE PATH ==========
 def _get_db_path() -> str:
     env_path = os.getenv("DB_PATH")
